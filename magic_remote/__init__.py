@@ -1,0 +1,1 @@
+"""LG Magic Remote Studio."""

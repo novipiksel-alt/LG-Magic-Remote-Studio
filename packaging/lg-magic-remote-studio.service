@@ -1,0 +1,12 @@
+[Unit]
+Description=LG Magic Remote Studio local mappings
+
+[Service]
+Type=simple
+ExecStart=%h/.local/bin/lg-magic-remote-studio run
+Restart=on-failure
+RestartSec=5s
+NoNewPrivileges=yes
+
+[Install]
+WantedBy=default.target

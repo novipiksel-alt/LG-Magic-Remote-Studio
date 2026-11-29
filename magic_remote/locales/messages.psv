@@ -1,0 +1,261 @@
+# Srpski izvor | English | Deutsch | Français
+Jezik|Language|Sprache|Langue
+Grafikon šest preliminarnih senzorskih kanala|Chart of six raw sensor channels|Diagramm der sechs Rohsensorkanäle|Graphique des six canaux bruts
+Pokretanje…|Starting…|Startet…|Démarrage…
+Baterija —|Battery —|Akku —|Batterie —
+Daljinski|Remote|Fernbedienung|Télécommande
+Poveži sada|Connect now|Jetzt verbinden|Connecter
+Automatsko povezivanje|Auto connect|Automatisch verbinden|Connexion auto
+Profil|Profile|Profil|Profil
+Novi profil|New profile|Neues Profil|Nouveau profil
+Lokalne akcije|Local actions|Lokale Aktionen|Actions locales
+Omogućava klikove, točkić, zvuk, zumiranje i crvenu tipku.|Enable clicks, scrolling, volume, zoom and the red button.|Aktiviert Klicks, Scrollen, Lautstärke, Zoom und die rote Taste.|Active les clics, le défilement, le volume, le zoom et la touche rouge.
+Telemetrija|Telemetry|Telemetrie|Télémétrie
+Tipke|Buttons|Tasten|Touches
+Air Mouse|Air Mouse|Luftmaus|Souris gestuelle
+HID deskriptor|HID descriptor|HID-Deskriptor|Descripteur HID
+Radar kalibracija|Radar calibration|Radarkalibrierung|Calibrage radar
+OK / Wheel|OK / wheel|OK / Rad|OK / molette
+Power|Power|Ein/Aus|Marche
+Input|Input|Eingang|Entrée
+Output|Output|Ausgabe|Sortie
+Feature|Feature|Funktion|Fonction
+List|List|Liste|Liste
+Mute|Mute|Stumm|Muet
+Home|Home|Start|Accueil
+Back|Back|Zurück|Retour
+Exit|Exit|Beenden|Quitter
+Wheel ↑|Wheel ↑|Rad ↑|Molette ↑
+Wheel ↓|Wheel ↓|Rad ↓|Molette ↓
+Settings|Settings|Einstellungen|Paramètres
+Voice|Voice|Sprache|Voix
+Red|Red|Rot|Rouge
+Green|Green|Grün|Vert
+Yellow|Yellow|Gelb|Jaune
+Blue|Blue|Blau|Bleu
+Čekam izvještaje|Waiting for reports|Warte auf Berichte|En attente de rapports
+Bez oznake|No label|Ohne Markierung|Sans étiquette
+Mirovanje|At rest|Stillstand|Au repos
+Zamah lijevo|Sweep left|Schwenk nach links|Mouvement à gauche
+Zamah desno|Sweep right|Schwenk nach rechts|Mouvement à droite
+Zamah gore|Sweep up|Schwenk nach oben|Mouvement vers le haut
+Zamah dolje|Sweep down|Schwenk nach unten|Mouvement vers le bas
+Rotacija oko uzdužne ose|Roll about the length axis|Drehung um die Längsachse|Rotation sur l’axe longitudinal
+Snimi JSONL|Record JSONL|JSONL aufnehmen|Enregistrer en JSONL
+RAW HEX  ·  posljednjih 240 izvještaja|RAW HEX  ·  last 240 reports|HEX-ROHDATEN  ·  letzte 240 Berichte|HEX BRUT  ·  240 derniers rapports
+Tipka čeka učenje.|Button not learned yet.|Taste noch nicht angelernt.|Touche non apprise.
+Stalno stanje|Held state|Gehaltene Taste|État maintenu
+Kratki impuls|Short pulse|Kurzer Impuls|Impulsion courte
+Uči tipku|Learn button|Taste anlernen|Apprendre la touche
+Odustani|Cancel|Abbrechen|Annuler
+Zaboravi potpis|Forget signature|Signatur löschen|Oublier la signature
+Odaberite tipku i započnite snimanje dok je otpuštena.|Choose a button and start recording while it is released.|Taste wählen und Aufnahme bei losgelassener Taste starten.|Choisis une touche et lance l’enregistrement lorsqu’elle est relâchée.
+Tipka|Button|Taste|Touche
+Akcija u profilu|Profile action|Profilaktion|Action du profil
+HID potpis|HID signature|HID-Signatur|Signature HID
+Način učenja|Learning mode|Lernmodus|Mode d’apprentissage
+Vođena kalibracija određuje dva kanala, njihov smjer i šum u mirovanju.|Guided calibration finds two channels, their direction and idle noise.|Die geführte Kalibrierung ermittelt zwei Kanäle, ihre Richtung und das Rauschen in Ruhe.|Le calibrage guidé identifie deux canaux, leur direction et leur bruit au repos.
+Režim|Preset|Voreinstellung|Préréglage
+Kalibriši nulu|Calibrate baseline|Nullpunkt kalibrieren|Calibrer le zéro
+Vođena kalibracija|Guided calibration|Geführte Kalibrierung|Calibrage guidé
+Centriraj kursor|Center cursor|Zeiger zentrieren|Centrer le curseur
+Horizontalni kanal|Horizontal channel|Horizontaler Kanal|Canal horizontal
+Vertikalni kanal|Vertical channel|Vertikaler Kanal|Canal vertical
+Obrni horizontalni smjer|Invert horizontal direction|Horizontalrichtung umkehren|Inverser l’axe horizontal
+Obrni vertikalni smjer|Invert vertical direction|Vertikalrichtung umkehren|Inverser l’axe vertical
+Osjetljivost|Sensitivity|Empfindlichkeit|Sensibilité
+Najmanja mrtva zona|Minimum dead zone|Minimale Totzone|Zone morte minimale
+Izglađivanje|Smoothing|Glättung|Lissage
+Čekam HID Report Descriptor|Waiting for HID report descriptor|Warte auf HID-Berichtsdeskriptor|En attente du descripteur de rapport HID
+Stvarne dužine ulaznih izvještaja|Actual input report lengths|Tatsächliche Eingabeberichtslängen|Longueurs réelles des rapports d’entrée
+Bluetooth daljinski|Bluetooth remote|Bluetooth-Fernbedienung|Télécommande Bluetooth
+MAC adresa · prazno za auto detekciju|MAC address · leave blank for auto detection|MAC-Adresse · leer für automatische Erkennung|Adresse MAC · vide pour la détection automatique
+Demo · sačuvanje profila je isključeno.|Demo · profile saving is disabled.|Demo · Profile werden nicht gespeichert.|Démo · enregistrement des profils désactivé.
+{0} · verifikacija završena|{0} · verification complete|{0} · Prüfung abgeschlossen|{0} · vérification terminée
+{0} · HID deskriptor nije podržan.|{0} · unsupported HID descriptor.|{0} · HID-Deskriptor wird nicht unterstützt.|{0} · descripteur HID non pris en charge.
+{0} · potvrđen kompatibilan HID tok|{0} · compatible HID stream verified|{0} · kompatibler HID-Datenstrom bestätigt|{0} · flux HID compatible confirmé
+{0} · čekam kompatibilne pakete|{0} · waiting for compatible packets|{0} · warte auf kompatible Pakete|{0} · en attente de paquets compatibles
+Čekam kompatibilan daljinski. Probudite ga ili registrujte novi.|Waiting for a compatible remote. Wake it or register a new one.|Warte auf eine kompatible Fernbedienung. Aufwecken oder eine neue registrieren.|En attente d’une télécommande compatible. Réveille-la ou enregistre-en une nouvelle.
+Uparivanje je pokrenuto; odustajem od izrade profila.|Pairing started; profile creation canceled.|Kopplung gestartet; Profilerstellung abgebrochen.|Appairage lancé ; création du profil annulée.
+Zaustavljam Bluetooth pretragu…|Stopping Bluetooth scan…|Bluetooth-Suche wird beendet…|Arrêt de la recherche Bluetooth…
+Uparujem odabrani uređaj…|Pairing the selected device…|Ausgewähltes Gerät wird gekoppelt…|Appairage de l’appareil sélectionné…
+Tražim daljinske · probudi novi uređaj.|Scanning for remotes · wake the new device.|Suche Fernbedienungen · neues Gerät aufwecken.|Recherche de télécommandes · réveille le nouvel appareil.
+Registracija · {0}|Registration · {0}|Registrierung · {0}|Enregistrement · {0}
+Nije pronađen podržani model daljinskog.|No supported remote found.|Keine unterstützte Fernbedienung gefunden.|Aucune télécommande prise en charge trouvée.
+Registruj novi daljinski|Register a new remote|Neue Fernbedienung registrieren|Enregistrer une télécommande
+Pronađeni kandidati za MR15RA|Detected MR15RA candidates|Erkannte MR15RA-Kandidaten|Appareils MR15RA détectés
+uparen|paired|gekoppelt|appairé
+novi|new|neu|nouveau
+Bluetooth uparivanje|Bluetooth pairing|Bluetooth-Kopplung|Appairage Bluetooth
+Upari novi daljinski {0}?|Pair the new remote {0}?|Neue Fernbedienung {0} koppeln?|Appairer la télécommande {0} ?
+Kalibracija nema potvrđen uređaj.|No device was confirmed for this calibration.|Kein bestätigtes Gerät für diese Kalibrierung.|Aucun appareil confirmé pour ce calibrage.
+Sačuvaj kalibraciju|Save calibration|Kalibrierung speichern|Enregistrer le calibrage
+Naziv novog profila|New profile name|Name des neuen Profils|Nom du nouveau profil
+Unesi novi, jedinstveni naziv profila.|Enter a new, unique profile name.|Einen neuen, eindeutigen Profilnamen eingeben.|Saisis un nouveau nom de profil unique.
+Vođeno programiranje · otpusti označenu tipku, pa pokreni „Uči tipku“.|Guided setup · release the highlighted button, then choose “Learn button”.|Geführte Einrichtung · markierte Taste loslassen, dann „Taste anlernen“ wählen.|Configuration guidée · relâche la touche indiquée, puis choisis « Apprendre la touche ».
+Spremanje konfiguracije nije uspjelo · {0}|Could not save configuration · {0}|Konfiguration konnte nicht gespeichert werden · {0}|Échec de l’enregistrement de la configuration · {0}
+Lokalni izlaz · {0}|Local output · {0}|Lokale Ausgabe · {0}|Sortie locale · {0}
+Naziv|Name|Name|Nom
+ · Provjerite dozvole u aktivnoj lokalnoj sesiji (sudo ./install.sh --uinput).| · Check permissions in the active local session (sudo ./install.sh --uinput).| · Rechte der aktiven lokalen Sitzung prüfen (sudo ./install.sh --uinput).| · Vérifie les autorisations de la session locale active (sudo ./install.sh --uinput).
+Lokalne akcije · {0}|Local actions · {0}|Lokale Aktionen · {0}|Actions locales · {0}
+Kalibrišite nultu tačku prije uključivanja.|Calibrate the baseline before enabling.|Vor dem Einschalten den Nullpunkt kalibrieren.|Calibre le zéro avant l’activation.
+Demo · virtualni izlaz isključen|Demo · virtual output disabled|Demo · virtuelle Ausgabe deaktiviert|Démo · sortie virtuelle désactivée
+Virtualni miš aktivan|Virtual mouse active|Virtuelle Maus aktiv|Souris virtuelle active
+Spreman za uključivanje|Ready to enable|Bereit zum Aktivieren|Prêt à activer
+Potrebna kalibracija|Calibration required|Kalibrierung erforderlich|Calibrage nécessaire
+Ugrađeni HID kod 0x{0}|Built-in HID code 0x{0}|Integrierter HID-Code 0x{0}|Code HID intégré 0x{0}
+Ugrađeni HID pomak točkića|Built-in HID wheel movement|Integrierte HID-Radbewegung|Défilement HID intégré
+Snimanje · aktivirajte fizičku tipku jednom sada.|Recording · press the physical button once now.|Aufnahme · jetzt einmal die physische Taste drücken.|Enregistrement · appuie une fois sur la touche physique.
+Snimanje · držite trenutno stanje tipke.|Recording · keep the button in its current state.|Aufnahme · aktuellen Tastenzustand beibehalten.|Enregistrement · garde la touche dans son état actuel.
+Za prvo snimanje ostavite tipku otpuštenu.|Leave the button released for the first recording.|Taste bei der ersten Aufnahme loslassen.|Laisse la touche relâchée pour le premier enregistrement.
+Snimam mirovanje. Ostavi daljinski na stolu.|Recording at rest. Leave the remote on the table.|Aufnahme in Ruhe. Fernbedienung auf dem Tisch lassen.|Enregistrement au repos. Laisse la télécommande sur la table.
+{0}/5 · Snimam · {1}|{0}/5 · Recording · {1}|{0}/5 · Aufnahme · {1}|{0}/5 · Enregistrement · {1}
+{0}/5 · {1} Klikni „Snimi korak“, pa izvedi pokret.|{0}/5 · {1} Click “Record step”, then move.|{0}/5 · {1} „Schritt aufnehmen“ wählen, dann bewegen.|{0}/5 · {1} Clique sur « Enregistrer l’étape », puis fais le mouvement.
+Snimi korak|Record step|Schritt aufnehmen|Enregistrer l’étape
+Pronađene ose C{0} / C{1} · odziv {2} / {3}|Found axes C{0} / C{1} · response {2} / {3}|Achsen C{0} / C{1} erkannt · Signal {2} / {3}|Axes C{0} / C{1} détectés · réponse {2} / {3}
+Kalibracija važi za ovu sesiju.|Calibration applies to this session.|Kalibrierung gilt für diese Sitzung.|Calibrage valable pour cette session.
+Centriranje kursora je dostupno u X11 sesiji.|Cursor centering is available in X11 sessions.|Zeigerzentrierung ist in X11-Sitzungen verfügbar.|Le centrage est disponible dans les sessions X11.
+pokrenite snimanje pa jednom aktivirajte tipku|start recording, then press the button once|Aufnahme starten, dann die Taste einmal drücken|lance l’enregistrement, puis appuie une fois sur la touche
+držite fizičku tipku|hold the physical button|physische Taste gedrückt halten|maintiens la touche physique
+otpustite fizičku tipku|release the physical button|physische Taste loslassen|relâche la touche physique
+Korak {0}/4 · {1}, pa pokrenite snimanje.|Step {0}/4 · {1}, then start recording.|Schritt {0}/4 · {1}, dann Aufnahme starten.|Étape {0}/4 · {1}, puis lance l’enregistrement.
+Snimi naredno stanje|Record next state|Nächsten Zustand aufnehmen|Enregistrer l’état suivant
+Potpis spremljen. Provjerite označavanje tipke.|Signature saved. Check the button highlight.|Signatur gespeichert. Tastenmarkierung prüfen.|Signature enregistrée. Vérifie la mise en évidence.
+Potpis nije jednoznačan. Snimite RAW i pregledajte izvještaje.|Ambiguous signature. Record raw data and inspect the reports.|Mehrdeutige Signatur. Rohdaten aufnehmen und Berichte prüfen.|Signature ambiguë. Enregistre les données brutes et examine les rapports.
+Vođena kalibracija spremljena|Guided calibration saved|Geführte Kalibrierung gespeichert|Calibrage guidé enregistré
+Nulta tačka spremljena|Baseline saved|Nullpunkt gespeichert|Zéro enregistré
+Čeka kalibraciju|Waiting for calibration|Warte auf Kalibrierung|En attente de calibrage
+Šum i odstupanje nule biće prikazani nakon kalibracije.|Noise and baseline offset appear after calibration.|Rauschen und Nullpunktabweichung erscheinen nach der Kalibrierung.|Le bruit et l’écart du zéro s’affichent après le calibrage.
+C{0}: nula {1}, šum {2}, mrtva zona {3}|C{0}: baseline {1}, noise {2}, dead zone {3}|C{0}: Nullpunkt {1}, Rauschen {2}, Totzone {3}|C{0} : zéro {1}, bruit {2}, zone morte {3}
+Potvrđeno mirovanje|Confirmed at rest|Stillstand bestätigt|Repos confirmé
+Čeka pokret|Waiting for movement|Warte auf Bewegung|En attente de mouvement
+Obrada paketa|Processing packets|Pakete werden verarbeitet|Traitement des paquets
+Snimi RAW HID izvještaje|Record raw HID reports|HID-Rohberichte aufnehmen|Enregistrer les rapports HID bruts
+Snimanje · {0}|Recording · {0}|Aufnahme · {0}|Enregistrement · {0}
+Zaustavi snimanje|Stop recording|Aufnahme stoppen|Arrêter l’enregistrement
+Snimanje završeno · {0} paketa.|Recording complete · {0} packets.|Aufnahme abgeschlossen · {0} Pakete.|Enregistrement terminé · {0} paquets.
+Veza je prekinuta. Ponovo poveži isti daljinski i izaberi Nastavi.|Connection lost. Reconnect the same remote and choose Resume.|Verbindung getrennt. Dieselbe Fernbedienung verbinden und „Fortsetzen“ wählen.|Connexion perdue. Reconnecte la même télécommande puis choisis « Reprendre ».
+Daljinski · auto|Remote · auto|Fernbedienung · auto|Télécommande · auto
+Baterija {0}%|Battery {0}%|Akku {0} %|Batterie {0} %
+Veza je prekinuta tokom kalibracije. Probudite daljinski i ponovite.|Disconnected during calibration. Wake the remote and try again.|Verbindung bei der Kalibrierung getrennt. Fernbedienung aufwecken und erneut versuchen.|Connexion perdue pendant le calibrage. Réveille la télécommande et réessaie.
+Paketi su stali. Probudite daljinski i izaberite Nastavi.|Packets stopped. Wake the remote and choose Resume.|Keine Pakete mehr. Fernbedienung aufwecken und „Fortsetzen“ wählen.|Plus de paquets. Réveille la télécommande et choisis « Reprendre ».
+{0} {1}  {2} bita  {3} B|{0} {1}  {2} bits  {3} B|{0} {1}  {2} Bit  {3} B|{0} {1}  {2} bits  {3} o
+RAW descriptor|Raw descriptor|Rohdeskriptor|Descripteur brut
+{0} paketa/s|{0} packets/s|{0} Pakete/s|{0} paquets/s
+{0} paketa|{0} packets|{0} Pakete|{0} paquets
+Radar sa osam ciljnih tačaka i internim kursorom|Radar with eight targets and an internal cursor|Radar mit acht Zielen und internem Zeiger|Radar à huit cibles et curseur interne
+Čekam kompatibilan HID uređaj.|Waiting for a compatible HID device.|Warte auf ein kompatibles HID-Gerät.|En attente d’un appareil HID compatible.
+Pokreni|Start|Starten|Démarrer
+Pauziraj|Pause|Pausieren|Mettre en pause
+Ponovi korak|Repeat step|Schritt wiederholen|Répéter l’étape
+Otkaži|Cancel|Abbrechen|Annuler
+Sačuvaj|Save|Speichern|Enregistrer
+Programiraj tipke|Configure buttons|Tasten konfigurieren|Configurer les touches
+Vrati prethodni profil|Restore previous profile|Vorheriges Profil wiederherstellen|Rétablir le profil précédent
+Nastavi|Resume|Fortsetzen|Reprendre
+Profil je sačuvan. Možeš programirati tipke.|Profile saved. You can configure the buttons.|Profil gespeichert. Die Tasten können konfiguriert werden.|Profil enregistré. Tu peux configurer les touches.
+Kalibriši daljinski u osam smjerova i provjeri rad internog kursora.|Calibrate the remote in eight directions and test the internal cursor.|Fernbedienung in acht Richtungen kalibrieren und den internen Zeiger testen.|Calibre la télécommande dans huit directions et teste le curseur interne.
+  ·  Zadržavanje {0} / 800 ms|  ·  Hold {0} / 800 ms|  ·  Halten {0} / 800 ms|  ·  Maintien {0} / 800 ms
+Ose C{0}{1} / C{2}{3} · osjetljivost {4} · mrtva zona {5}|Axes C{0}{1} / C{2}{3} · sensitivity {4} · dead zone {5}|Achsen C{0}{1} / C{2}{3} · Empfindlichkeit {4} · Totzone {5}|Axes C{0}{1} / C{2}{3} · sensibilité {4} · zone morte {5}
+Drift {0} px/s · otklon H→V {1}, V→H {2}|Drift {0} px/s · cross-axis H→V {1}, V→H {2}|Drift {0} px/s · Achsabweichung H→V {1}, V→H {2}|Dérive {0} px/s · écart entre axes H→V {1}, V→H {2}
+Kvalitet {0}/100 · odstupanje {1} px · podrhtavanje {2} px · pogađanje {3} s|Quality {0}/100 · error {1} px · jitter {2} px · target time {3} s|Qualität {0}/100 · Abweichung {1} px · Zittern {2} px · Zielzeit {3} s|Qualité {0}/100 · écart {1} px · tremblement {2} px · temps de visée {3} s
+gornjoj tački|the top target|dem oberen Ziel|la cible du haut
+donjoj tački|the bottom target|dem unteren Ziel|la cible du bas
+lijevoj tački|the left target|dem linken Ziel|la cible de gauche
+desnoj tački|the right target|dem rechten Ziel|la cible de droite
+gornjoj lijevoj tački|the upper-left target|dem Ziel oben links|la cible en haut à gauche
+gornjoj desnoj tački|the upper-right target|dem Ziel oben rechts|la cible en haut à droite
+donjoj lijevoj tački|the lower-left target|dem Ziel unten links|la cible en bas à gauche
+donjoj desnoj tački|the lower-right target|dem Ziel unten rechts|la cible en bas à droite
+Nedostaje dovoljno uzoraka prema {0}.|Too few samples toward {0}.|Zu wenige Messwerte in Richtung {0}.|Trop peu d’échantillons vers {0}.
+Pokret prema {0} nije dovoljno jasan.|Movement toward {0} was unclear.|Bewegung in Richtung {0} war nicht eindeutig.|Le mouvement vers {0} n’était pas assez net.
+Kalibracija je pauzirana.|Calibration paused.|Kalibrierung pausiert.|Calibrage en pause.
+Usmjeri daljinski prema centru i zadrži ga mirno.|Point at the center and hold the remote still.|Auf die Mitte zielen und die Fernbedienung ruhig halten.|Vise le centre et maintiens la télécommande immobile.
+SNIMAM – pomjeri prema {0}, jednim ravnomjernim zakretom, pa zadrži položaj.|RECORDING – move toward {0} in one smooth motion, then hold.|AUFNAHME – gleichmäßig zu {0} bewegen, dann halten.|ENREGISTREMENT – tourne d’un mouvement régulier vers {0}, puis maintiens la position.
+Vrati daljinski prema centru i zadrži ga mirno za naredni korak.|Return to center and hold still for the next step.|Zur Mitte zurückkehren und für den nächsten Schritt ruhig halten.|Reviens vers le centre et reste immobile pour l’étape suivante.
+SNIMAM – pomjeri kursor prema {0}. Zadrži ga 800 ms ili pritisni OK unutar cilja.|RECORDING – move the cursor toward {0}. Hold for 800 ms or press OK inside the target.|AUFNAHME – bewege den Zeiger zu {0}. 800 ms halten oder im Ziel OK drücken.|ENREGISTREMENT – déplace le curseur vers {0}. Maintiens-le 800 ms ou appuie sur OK à l’intérieur de la cible.
+Kalibracija je provjerena. Sačuvaj kao novi profil.|Calibration verified. Save it as a new profile.|Kalibrierung geprüft. Als neues Profil speichern.|Calibrage vérifié. Enregistre-le comme nouveau profil.
+Primijećen je pokret. Zadrži daljinski mirno prema centru.|Movement detected. Hold the remote still, pointing at center.|Bewegung erkannt. Fernbedienung ruhig auf die Mitte richten.|Mouvement détecté. Maintiens la télécommande immobile vers le centre.
+Korak nije završen. Nastavi ili ponovi korak.|Step incomplete. Resume or repeat the step.|Schritt nicht beendet. Fortsetzen oder wiederholen.|Étape incomplète. Reprends ou répète l’étape.
+{0} Pokreni ponovno mjerenje.|{0} Restart measurement.|{0} Messung neu starten.|{0} Relance la mesure.
+Položi daljinski vodoravno i ostavi ga potpuno mirno.|Lay the remote flat and keep it completely still.|Fernbedienung flach ablegen und ruhig halten.|Pose la télécommande à plat et laisse-la immobile.
+Zakreni daljinski udesno u jednom ravnomjernom potezu, pa ga zadrži.|Turn the remote right in one smooth motion, then hold.|Fernbedienung gleichmäßig nach rechts drehen, dann halten.|Tourne la télécommande à droite d’un mouvement régulier, puis maintiens-la.
+Zakreni daljinski ulijevo do početnog položaja, pa ga zadrži.|Turn the remote left to the starting position, then hold.|Fernbedienung nach links in die Ausgangslage drehen und halten.|Tourne la télécommande vers la gauche jusqu’à la position de départ, puis maintiens-la.
+Zakreni vrh daljinskog prema dolje u jednom potezu, pa ga zadrži.|Tilt the tip downward in one motion, then hold.|Spitze gleichmäßig nach unten neigen, dann halten.|Incline la pointe vers le bas d’un mouvement, puis maintiens-la.
+Vrati vrh daljinskog prema gore do početnog položaja, pa ga zadrži.|Tilt the tip up to the starting position, then hold.|Spitze nach oben in die Ausgangslage bringen und halten.|Relève la pointe jusqu’à la position de départ, puis maintiens-la.
+Precizni|Precision|Präzise|Précision
+Balansirani|Balanced|Ausgewogen|Équilibré
+Brzi|Fast|Schnell|Rapide
+Nevažeće Air Mouse postavke.|Invalid Air Mouse settings.|Ungültige Luftmaus-Einstellungen.|Paramètres de souris gestuelle invalides.
+Potrebno je najmanje 25 senzorskih paketa za kalibraciju.|Calibration needs at least 25 sensor packets.|Für die Kalibrierung sind mindestens 25 Sensorpakete nötig.|Le calibrage exige au moins 25 paquets de capteurs.
+Kanali nisu bili mirni (C{0}). Ponovite kalibraciju.|Channels were moving (C{0}). Repeat calibration.|Kanäle waren nicht in Ruhe (C{0}). Kalibrierung wiederholen.|Les canaux n’étaient pas stables (C{0}). Répète le calibrage.
+Premalo paketa u jednom smjeru. Probudite daljinski i ponovite pokret.|Too few packets in one direction. Wake the remote and repeat.|Zu wenige Pakete in einer Richtung. Fernbedienung aufwecken und Bewegung wiederholen.|Trop peu de paquets dans une direction. Réveille la télécommande et répète le mouvement.
+Nema dovoljno uzoraka pokreta i zadržavanja položaja.|Too few movement and hold samples.|Zu wenige Bewegungs- und Haltemesswerte.|Trop peu d’échantillons de mouvement et de maintien.
+Nema jasnog odgovora u oba smjera. Zakrenite samo po traženoj osi i zadržite položaj.|No clear response in both directions. Turn along the requested axis and hold.|Keine eindeutige Reaktion in beiden Richtungen. Nur um die gewünschte Achse drehen und halten.|Pas de réponse claire dans les deux sens. Tourne seulement sur l’axe demandé et maintiens la position.
+Dva kanala slično reaguju. Ponovite čist zakret po jednoj osi.|Two channels respond similarly. Repeat the turn on one axis.|Zwei Kanäle reagieren ähnlich. Drehung um eine einzelne Achse wiederholen.|Deux canaux répondent de façon similaire. Répète la rotation sur un seul axe.
+Isti kanal je izabran za obje ose. Ponovite sa odvojenim zakretima.|Both axes used the same channel. Repeat with separate turns.|Beide Achsen verwenden denselben Kanal. Mit getrennten Drehungen wiederholen.|Les deux axes utilisent le même canal. Répète avec des rotations distinctes.
+Bez akcije|No action|Keine Aktion|Aucune action
+Lijevi klik|Left click|Linksklick|Clic gauche
+Desni klik|Right click|Rechtsklick|Clic droit
+Srednji klik|Middle click|Mittelklick|Clic milieu
+Scroll gore|Scroll up|Nach oben scrollen|Défiler vers le haut
+Scroll dolje|Scroll down|Nach unten scrollen|Défiler vers le bas
+Razmak|Space|Leertaste|Espace
+Strelica gore|Up arrow|Pfeil nach oben|Flèche vers le haut
+Strelica dolje|Down arrow|Pfeil nach unten|Flèche vers le bas
+Strelica lijevo|Left arrow|Pfeil nach links|Flèche vers la gauche
+Strelica desno|Right arrow|Pfeil nach rechts|Flèche vers la droite
+Pojačaj|Volume up|Lauter|Monter le volume
+Utišaj|Volume down|Leiser|Baisser le volume
+Play / Pause|Play / pause|Wiedergabe / Pause|Lecture / pause
+Sljedeći zapis|Next track|Nächster Titel|Piste suivante
+Prethodni zapis|Previous track|Vorheriger Titel|Piste précédente
+Ctrl + plus|Ctrl + plus|Strg + Plus|Ctrl + plus
+Ctrl + minus|Ctrl + minus|Strg + Minus|Ctrl + moins
+Uključi / isključi Air Mouse|Toggle Air Mouse|Luftmaus umschalten|Activer ou désactiver la souris gestuelle
+Prethodna stranica|Previous page|Vorherige Seite|Page précédente
+Tastatura {0}|Keyboard {0}|Tastatur {0}|Clavier {0}
+Nevažeći ID potpisa tipke.|Invalid button signature ID.|Ungültige ID der Tastensignatur.|Identifiant de signature de touche invalide.
+Nevažeća maska ili stanje potpisa tipke.|Invalid signature mask or state.|Ungültige Signaturmaske oder Tastenstellung.|Masque ou état de signature invalide.
+Impuls treba imati potpuni HEX potpis.|Pulse requires a complete HEX signature.|Der Impuls benötigt eine vollständige HEX-Signatur.|L’impulsion exige une signature HEX complète.
+Potrebna su dva ciklusa pritiska i otpuštanja.|Two press-and-release cycles are required.|Zwei Druck- und Loslasszyklen sind nötig.|Deux cycles d’appui et de relâchement sont nécessaires.
+Potrebna su dva odvojena impulsa.|Two separate pulses are required.|Zwei separate Impulse sind nötig.|Deux impulsions distinctes sont nécessaires.
+Nepodržana verzija konfiguracije.|Unsupported configuration version.|Nicht unterstützte Konfigurationsversion.|Version de configuration non prise en charge.
+Nevažeći potpisi tipki.|Invalid button signatures.|Ungültige Tastensignaturen.|Signatures de touches invalides.
+Nevažeća konfiguracija profila.|Invalid profile configuration.|Ungültige Profilkonfiguration.|Configuration du profil invalide.
+D-Bus poziv nije uspio.|D-Bus call failed.|D-Bus-Aufruf fehlgeschlagen.|L’appel D-Bus a échoué.
+Bluetooth pretraga nije završena. Provjeri da li je adapter uključen.|Bluetooth scan did not complete. Check that Bluetooth is on.|Bluetooth-Suche unvollständig. Bluetooth einschalten und erneut versuchen.|Recherche Bluetooth incomplète. Vérifie que le Bluetooth est activé.
+Odabrani kompatibilni daljinski više nije dostupan.|The selected compatible remote is no longer available.|Die ausgewählte Fernbedienung ist nicht mehr verfügbar.|La télécommande compatible sélectionnée n’est plus disponible.
+Očekivana je Bluetooth MAC adresa.|A Bluetooth MAC address is required.|Eine Bluetooth-MAC-Adresse ist erforderlich.|Une adresse MAC Bluetooth est requise.
+Nepotpuno zaglavlje HID stavke.|Incomplete HID item header.|Unvollständiger HID-Elementkopf.|En-tête d’élément HID incomplet.
+Nepotpuna duga HID stavka.|Incomplete long HID item.|Unvollständiges langes HID-Element.|Élément HID long incomplet.
+Nepotpuna HID stavka.|Incomplete HID item.|Unvollständiges HID-Element.|Élément HID incomplet.
+Nevažeći HID report ID.|Invalid HID report ID.|Ungültige HID-Berichts-ID.|Identifiant de rapport HID invalide.
+HID Pop bez prethodnog Push.|HID Pop without a preceding Push.|HID Pop ohne vorheriges Push.|HID Pop sans Push préalable.
+Nevažeći kraj HID kolekcije.|Invalid HID collection end.|Ungültiges Ende der HID-Sammlung.|Fin de collection HID invalide.
+Nepotpuna HID struktura.|Incomplete HID structure.|Unvollständige HID-Struktur.|Structure HID incomplète.
+nepoznat ID|unknown ID|unbekannte ID|identifiant inconnu
+deskriptor {0} B|descriptor {0} B|Deskriptor {0} B|descripteur {0} o
+dužina odgovara|length matches|passende Länge|longueur conforme
+HIDRAW je zatvoren.|HIDRAW closed.|HIDRAW wurde geschlossen.|HIDRAW est fermé.
+HIDRAW prekinut · čekam daljinski|HIDRAW disconnected · waiting for remote|HIDRAW getrennt · warte auf Fernbedienung|HIDRAW déconnecté · en attente de la télécommande
+Pronađeno je više daljinskih. Odaberite MAC adresu.|Multiple remotes found. Select a MAC address.|Mehrere Fernbedienungen gefunden. Eine MAC-Adresse wählen.|Plusieurs télécommandes détectées. Choisis une adresse MAC.
+Pristup odbijen · {0}. Provjerite udev pravila.|Access denied · {0}. Check udev rules.|Zugriff verweigert · {0}. udev-Regeln prüfen.|Accès refusé · {0}. Vérifie les règles udev.
+Nedostaje {0} · čekam HIDRAW|Missing {0} · waiting for HIDRAW|{0} fehlt · warte auf HIDRAW|{0} introuvable · en attente de HIDRAW
+Čekam HIDRAW · probudite daljinski|Waiting for HIDRAW · wake the remote|Warte auf HIDRAW · Fernbedienung aufwecken|En attente de HIDRAW · réveille la télécommande
+HIDRAW prekinut · {0}|HIDRAW disconnected · {0}|HIDRAW getrennt · {0}|HIDRAW déconnecté · {0}
+Demo · generisani izvještaji|Demo · generated reports|Demo · generierte Berichte|Démo · rapports générés
+XDG_RUNTIME_DIR nedostaje.|XDG_RUNTIME_DIR is missing.|XDG_RUNTIME_DIR fehlt.|XDG_RUNTIME_DIR est absent.
+Druga instanca već koristi lokalni izlaz.|Another instance is using local output.|Eine andere Instanz nutzt die lokale Ausgabe.|Une autre instance utilise la sortie locale.
+Virtualni {0} · /dev/uinput · {1}|Virtual {0} · /dev/uinput · {1}|Virtuelles Gerät {0} · /dev/uinput · {1}|Périphérique virtuel {0} · /dev/uinput · {1}
+miš|mouse|Maus|souris
+tastatura|keyboard|Tastatur|clavier
+Bluetooth povezivanje je u toku|Bluetooth connection in progress|Bluetooth-Verbindung wird hergestellt|Connexion Bluetooth en cours
+Omogućava klikove, točkić, zvuk i zumiranje.|Enables clicks, scrolling, volume and zoom.|Aktiviert Klicks, Scrollen, Lautstärke und Zoom.|Active les clics, le défilement, le volume et le zoom.
+Glavni prekidač|Main switch|Hauptschalter|Commande principale
+Uključuje ili isključuje Air Mouse i lokalne akcije.|Turns Air Mouse and local actions on or off.|Schaltet Air Mouse und lokale Aktionen ein oder aus.|Active ou désactive la souris aérienne et les actions locales.
+Aktivaciona tipka|Activation button|Aktivierungstaste|Touche d’activation
+Bez tipke|No button|Keine Taste|Aucune touche
+Automatski · {0}|Automatic · {0}|Automatisch · {0}|Automatique · {0}
+{0} nije dostupna · {1}|{0} unavailable · {1}|{0} nicht verfügbar · {1}|{0} indisponible · {1}
+Nema potvrđenog Bluetooth koda za Power.|No Bluetooth key code confirmed for Power.|Kein bestätigter Bluetooth-Tastencode für die Ein/Aus-Taste.|Aucun code Bluetooth confirmé pour la touche Marche.

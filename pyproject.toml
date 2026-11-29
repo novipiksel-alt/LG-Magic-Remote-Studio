@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "lg-magic-remote-studio"
+version = "0.5.2b1"
+description = "Linux HIDRAW studio for the LGE MR15RA Bluetooth remote"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "GPL-3.0-or-later"
+license-files = ["LICENSE", "THIRD_PARTY_NOTICES.md"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Operating System :: POSIX :: Linux",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+desktop = ["PySide6-Essentials>=6.6,<7", "evdev>=1.7,<2"]
+test = ["pytest>=8"]
+
+[project.scripts]
+lg-magic-remote-studio = "magic_remote.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["magic_remote*"]
+
+[tool.setuptools.package-data]
+magic_remote = ["fixtures/*.hex", "locales/*.psv", "locales/*.qm", "locales/*.ts"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

@@ -1,0 +1,3 @@
+# MR15RA Bluetooth HID only. Grant access through logind to the active seat.
+ACTION!="remove", SUBSYSTEM=="hidraw", KERNELS=="0005:000F:3412.*", TAG+="uaccess"
+ACTION!="remove", SUBSYSTEM=="hidraw", KERNELS=="0005:0000:0000.*", IMPORT{parent}="HID_NAME", ENV{HID_NAME}=="LGE MR15RA", TAG+="uaccess"

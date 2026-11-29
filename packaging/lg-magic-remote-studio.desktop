@@ -1,0 +1,7 @@
+[Desktop Entry]
+Type=Application
+Name=LG Magic Remote Studio
+Comment=Telemetrija i mapiranje Bluetooth daljinskog
+Exec=lg-magic-remote-studio
+Terminal=false
+Categories=Utility;

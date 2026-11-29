@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+build/
+dist/
+*.egg-info/
+*.jsonl
+*.jsonl.gz
+!tests/fixtures/*.jsonl.gz
+/captures/
+/PROJECT_STATUS.md
