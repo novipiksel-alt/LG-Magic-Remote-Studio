@@ -37,11 +37,18 @@ def check():
         assert "fd " in window.raw.toPlainText()
         assert "0xFD" in window.descriptor.toPlainText()
         assert not window.output.isEnabled()
+        window.remote_buttons["Mute"].click()
+        assert window.selected == "Mute"
+        window.tabs.setCurrentIndex(0)
         window.remote_buttons["OK / Wheel"].click()
+        assert window.selected == "OK / Wheel"
         assert window.tabs.currentIndex() == 1
+        assert window.action.currentData() == "left"
+        window.action.setCurrentIndex(window.action.findData("right"))
+        assert window.config.profile.actions["OK / Wheel"] == "right"
         window.action.setCurrentIndex(window.action.findData("left"))
         assert window.config.profile.actions["OK / Wheel"] == "left"
-    except AssertionError:
+    except Exception:
         import traceback
         traceback.print_exc()
         app.exit(1)
